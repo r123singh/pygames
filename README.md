@@ -4,19 +4,19 @@ This repository showcases a collection of Python games and radio streaming tools
 
 ---
 Screenshot:
-| ![screenshot](1.png) |
+| ![screenshot](assets/1.png) |
 |:--:|
  | Playresume |
-| ![screenshot](2.png) |
+| ![screenshot](assets/2.png) |
 |:--:|
  | My Radio |
-| ![screenshot](3.png) |
+| ![screenshot](assets/3.png) |
 |:--:|
  | Snake Game |
-| ![screenshot](4.png) |
+| ![screenshot](assets/4.png) |
 |:--:|
  | Radio Streaming|
-| ![screenshot](5.png) |
+| ![screenshot](assets/5.png) |
 |:--:|
  | AI-Powered Maze Game |
 ---
