@@ -1,0 +1,16 @@
+# Enhanced Streaming Audio Requirements
+
+# Core dependencies
+pygame>=2.1.0
+requests>=2.28.0
+
+# Optional dependencies for advanced streaming
+python-vlc>=3.0.18121  # For VLC backend approach
+# Note: VLC media player must be installed separately
+
+# For FFmpeg approach (requires FFmpeg binary)
+# Download from: https://ffmpeg.org/download.html
+
+# Additional useful libraries
+pydub>=0.25.1  # For audio format conversion
+mutagen>=1.45.1  # For audio metadata
